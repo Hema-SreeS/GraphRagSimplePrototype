@@ -1,0 +1,7 @@
+streamlit
+scikit-learn
+networkx
+requests
+beautifulsoup4
+spacy
+pyvis
